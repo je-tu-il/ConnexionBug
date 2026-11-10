@@ -1,0 +1,7 @@
+# Dépendances pour ConnexionBug — Simulateur de Fake Lag & Mauvaise Connexion
+Pillow
+PyAudio
+customtkinter
+numpy
+opencv-python
+pyvirtualcam
