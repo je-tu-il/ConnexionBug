@@ -27,7 +27,7 @@ class FakeConnectionApp(ctk.CTk):
     def __init__(self):
         super().__init__()
 
-        self.title("Teams Bad Connection Simulator - Fake Lag Panel")
+        self.title("Simulateur de connexion · Audio et vidéo")
         self.geometry("1100x720")
         self.minsize(980, 680)
 
@@ -62,7 +62,7 @@ class FakeConnectionApp(ctk.CTk):
 
         title_lbl = ctk.CTkLabel(
             header_frame,
-            text="📡 SIMULATEUR DE MAUVAISE CONNEXION TEAMS",
+            text="Simulateur de connexion",
             font=ctk.CTkFont(size=18, weight="bold"),
             text_color="#6366F1"
         )
@@ -71,7 +71,7 @@ class FakeConnectionApp(ctk.CTk):
         # Bouton aide pilotes
         btn_driver_help = ctk.CTkButton(
             header_frame,
-            text="⚙️ Installer Pilotes Virtuels",
+            text="Installer les périphériques virtuels",
             command=self._launch_driver_installer,
             fg_color="#334155",
             hover_color="#475569",
@@ -99,7 +99,7 @@ class FakeConnectionApp(ctk.CTk):
         # Titre Apercu
         lbl_preview_title = ctk.CTkLabel(
             parent,
-            text="🎥 Aperçu du Flux Sortant (Ce que Teams verra)",
+            text="Aperçu du flux sortant",
             font=ctk.CTkFont(size=14, weight="bold")
         )
         lbl_preview_title.pack(anchor="w", padx=15, pady=(15, 8))
@@ -267,7 +267,7 @@ class FakeConnectionApp(ctk.CTk):
 
         self.btn_reset = ctk.CTkButton(
             parent,
-            text="🔄 Rétablir Connexion Normale (Annuler)",
+            text="Rétablir le flux normal",
             command=self._restore_normal,
             height=36,
             fg_color="#10B981",
@@ -279,7 +279,7 @@ class FakeConnectionApp(ctk.CTk):
     def _build_presets_tab(self, parent):
         lbl_info = ctk.CTkLabel(
             parent,
-            text="Changement instantané de la qualité réseau :",
+            text="Qualité simulée du flux",
             font=ctk.CTkFont(size=12, weight="bold")
         )
         lbl_info.pack(anchor="w", pady=(8, 8))
